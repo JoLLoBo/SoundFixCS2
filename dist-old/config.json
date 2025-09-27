@@ -1,0 +1,8 @@
+{
+    "GAME_VOLUME_NORMAL": 1.0,
+    "GAME_VOLUME_FLASHED": 0.0,
+    "FLASH_HOLD_TIME": 0.5,
+    "flash_sound_enabled": true,
+    "round_sound_enabled": true,
+    "ROUND_START_REDUCTION": 0.5
+}
